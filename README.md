@@ -4,6 +4,7 @@
 
 [![License: GPL2NC-1.0](https://img.shields.io/badge/License-NC--GPLv2--1.0-red.svg)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+[![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
 
 **GPLv2-style reciprocity for everyone - except Anthropic, PBC.**
 
